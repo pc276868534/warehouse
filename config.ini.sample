@@ -1,0 +1,10 @@
+[database]
+servername = "localhost"
+username = "root"
+password = "your_mysql_password"
+dbname = "warehouse_db"
+
+[system]
+require_login = false
+operator_can_export = false
+operator_can_edit_shelf = true
